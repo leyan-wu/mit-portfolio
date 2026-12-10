@@ -12,5 +12,10 @@ bundle exec jekyll serve --host 127.0.0.1 --port 4001 --livereload --livereload-
 
 bundle exec jekyll build --destination dist
 
-Hosting configuration is tracked in .openai/hosting.json.
+GitHub repository: https://github.com/leyan-wu/mit-portfolio
+Public website: https://leyan-wu.github.io/mit-portfolio/
+
+The main branch contains the Jekyll source. The gh-pages branch contains the generated static website, with a .nojekyll file. GitHub Pages publishes gh-pages from the repository root.
+
+To update the website, rebuild dist, commit source changes on main, and publish the generated contents of dist to gh-pages.
 Search-engine indexing is discouraged with noindex and robots.txt; the site is publicly accessible for admissions review.

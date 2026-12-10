@@ -8,8 +8,8 @@ title: Leyan Wu
 description: Research and creative portfolio for MIT Media Lab
 
 # 【新增】GitHub Pages 必须加这两个，否则链接、SEO、sitemap 都会出问题
-url: "https://leyan-wu-mit-portfolio.leyanwu56.chatgpt.site"
-baseurl: ""
+url: "https://leyan-wu.github.io"
+baseurl: "/mit-portfolio"
 
 author: Leyan Wu
 
