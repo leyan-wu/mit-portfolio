@@ -1,0 +1,38 @@
+plugins:
+  - jekyll-seo-tag
+  # jekyll-sitemap: run `bundle add jekyll-sitemap` then uncomment:
+  # - jekyll-sitemap
+theme: minima
+
+title: Leyan Wu
+description: Research and creative portfolio for MIT Media Lab
+
+# 【新增】GitHub Pages 必须加这两个，否则链接、SEO、sitemap 都会出问题
+url: "https://leyan-wu-mit-portfolio.leyanwu56.chatgpt.site"
+baseurl: ""
+
+author: Leyan Wu
+
+minima:
+  social_links:
+    - { platform: github,  user_url: "https://github.com/leyan-wu" }
+    - { platform: linkedin, user_url: "https://www.linkedin.com/in/leyan-wu-36398b31a" }
+    - { platform: email,   user_url: "mailto:lw403@duke.edu" }
+    # 可以再加（如果有的话）：
+    # - { platform: google_scholar, user_url: "你的 Google Scholar 链接" }
+    # - { platform: orcid, user_url: "你的 ORCID" }
+
+# 可选：让首页更友好
+header_pages:
+  - about.md
+  - projects.md
+  - publications.md
+  - creative.md
+
+# Keep build output and deployment metadata out of the generated website.
+exclude:
+  - dist
+  - .openai
+  - README.md
+  - Gemfile
+  - Gemfile.lock
