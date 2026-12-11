@@ -5,16 +5,18 @@
 
 <article class="case-study case-study-text">
   <header class="case-study-header">
-    <p class="case-study-theme">{{ p.theme }}</p>
+    {% unless page.minimal_header %}
+    <p class="case-study-theme">{{ p.research_type | default: p.theme }}</p>
+    {% endunless %}
     <h1 class="case-study-title">{{ p.name }}</h1>
     {% if p.role or p.period %}
     <p class="case-study-meta">
-      {% if p.role %}{{ p.role }}{% endif %}{% if p.role and p.period %} · {% endif %}{% if p.period %}{{ p.period }}{% endif %}
+      {% unless page.minimal_header %}{% if p.role %}{{ p.role }}{% endif %}{% if p.role and p.period %} · {% endif %}{% endunless %}{% if p.period %}{{ p.period }}{% endif %}
     </p>
     {% endif %}
   </header>
 
-  {% if page.layout == 'practice-case-study' %}
+  {% if page.layout == 'practice-case-study' and page.show_glance != false %}
     {% include case-study-glance.html project=p %}
   {% endif %}
 
@@ -39,7 +41,7 @@
     <p>{{ cs.system.body }}</p>
     {% if cs.system.image and cs.system.image != "" %}
     <figure class="case-study-figure case-study-section-gap">
-      <img src="{{ cs.system.image | relative_url }}" alt="Coller system workflow overview">
+      <img src="{{ cs.system.image | relative_url }}" alt="{{ cs.system.caption | default: p.name | strip_html | escape }}">
       {% if cs.system.caption %}<figcaption>{{ cs.system.caption }}</figcaption>{% endif %}
     </figure>
     {% endif %}

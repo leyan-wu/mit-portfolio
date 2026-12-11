@@ -23,9 +23,6 @@
           <a class="page-link{% if page.url == nav_page.url %} is-current{% endif %}" href="{{ nav_page.url | relative_url }}"{% if page.url == nav_page.url %} aria-current="page"{% endif %}>{{ nav_page.title | escape }}</a>
           {%- endif -%}
         {%- endfor -%}
-        {% if site.data.profile.cv and site.data.profile.cv != "" %}
-          <a class="page-link" href="{{ site.data.profile.cv | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View CV (PDF, opens in a new tab)">CV</a>
-        {% endif %}
       </div>
     </nav>
     {%- endif -%}

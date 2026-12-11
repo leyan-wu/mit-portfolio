@@ -5,28 +5,29 @@ hero: >
 hero_cta: About me →
 
 identity: >
-  My path into HCI began behind a camera and on the page. Directing films taught me to notice
-  gesture, hesitation, and the meanings people struggle to articulate; writing poetry taught me
-  to stay with ambiguity rather than resolve it too quickly. I'm Leyan (Robin) Wu, a CS and Applied
-  Mathematics student at Duke Kunshan University, where I study how technology shapes creative
-  expression and emotional experience.
+  My interests in HCI grow out of both research and creative practice. Working with film, poetry,
+  and collage has made me attentive to how people express experiences that are difficult to
+  articulate, and how meaning develops through making. I’m Leyan (Robin) Wu, an undergraduate at
+  Duke Kunshan University studying Applied Mathematics and Computational Sciences, with a focus
+  on computer science.
 
 photo: /assets/images/contact-hero.jpg
 
 vision: >
-  I'm interested in AI systems that do more than make creative work faster or easier. My research
-  explores how intentional friction—moments of mismatch, pause, or resistance—can encourage
-  reflection, open new interpretations, and help people retain authorship.
+  I investigate how AI can support creative exploration and reflection while preserving people’s
+  agency. In open-ended activities, people often discover what they want to express through the
+  activity itself. My research asks how the form and timing of AI interventions shape this process,
+  and how multimodal interactions can respond to emerging intentions without prematurely defining them.
 
 vision_note: >
-  This perspective grows out of my creative practice. Film and poetry have shown me that meaning
-  often emerges in the distance between intention and outcome. I ask whether interactive systems
-  can preserve that space rather than smoothing it away.
+  My creative practice informs these questions. Working with poetry, images, and physical materials
+  keeps me attentive to ambiguity and to meanings that emerge through making. I bring this perspective
+  into the interactive systems I build and study.
 
 interests:
-  - Human–AI co-creativity and embodied interaction
-  - Critical and reflective AI for creative practice
-  - Affective technologies for emotional well-being
+  - Human–AI interaction for creative exploration and reflection
+  - Multimodal and embodied interaction
+  - Human agency and personal meaning-making
 
 methods:
   - Co-design workshops and semi-structured interviews

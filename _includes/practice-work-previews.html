@@ -1,0 +1,7 @@
+<div class="practice-work-previews" aria-label="Selected pages from {{ include.title | escape }}">
+  {% for preview in include.previews limit: 2 %}
+  <a href="{{ include.document | relative_url }}#page={{ preview.page }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ include.title | escape }}, page {{ preview.page }} (PDF)">
+    <img src="{{ preview.src | relative_url }}" alt="{{ preview.alt | escape }}" width="1440" loading="lazy">
+  </a>
+  {% endfor %}
+</div>

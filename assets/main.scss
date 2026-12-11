@@ -999,10 +999,7 @@ button:focus-visible,
 }
 
 .film-teaser-blurb {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  display: block;
   color: var(--text-secondary);
 }
 
@@ -1058,6 +1055,43 @@ button:focus-visible,
   border-radius: 6px;
   border: 1px solid var(--border);
   display: block;
+}
+
+.practice-work-previews {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.practice-page .creative-item .practice-work-date {
+  margin: -0.4rem 0 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.practice-work-previews a {
+  display: block;
+  min-width: 0;
+  border: 0 !important;
+}
+
+.practice-work-previews img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 540px) {
+  .practice-work-previews {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
 }
 
 .film-status {
@@ -1854,11 +1888,6 @@ img {
   min-height: inherit;
   object-fit: contain;
   mix-blend-mode: multiply;
-  transition: transform 0.35s ease;
-}
-
-.home-project-image:hover img {
-  transform: scale(1.02);
 }
 
 .project-number {
@@ -1981,13 +2010,10 @@ img {
 }
 
 .practice-preview-copy > p:not(.editorial-index):not(.practice-preview-type) {
-  display: -webkit-box;
+  display: block;
   margin: 0 0 1.5rem;
-  overflow: hidden;
   color: #cbc8c0;
   font-size: 0.92rem;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 5;
 }
 
 .practice-preview-type {
@@ -2120,11 +2146,6 @@ img {
   max-height: 380px;
   object-fit: contain;
   mix-blend-mode: multiply;
-  transition: transform 0.35s ease;
-}
-
-.project-card:hover .project-card-image img {
-  transform: scale(1.025);
 }
 
 .project-card-content {
@@ -2546,10 +2567,8 @@ article.publications-page {
 }
 
 .publication-item {
-  display: grid;
-  grid-template-columns: 4rem 1fr;
-  gap: 1.5rem;
-  padding: 2.5rem 0;
+  display: block;
+  padding: 1.75rem 0;
   background: transparent;
   border: 0;
   border-bottom: 1px solid var(--border);
@@ -2557,13 +2576,6 @@ article.publications-page {
 
 .publication-item:hover {
   box-shadow: none;
-}
-
-.publication-number {
-  padding-top: 0.25rem;
-  color: var(--accent-coral);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
 }
 
 .publication-venue {
@@ -2575,14 +2587,31 @@ article.publications-page {
 }
 
 .publication-title {
-  max-width: 50rem;
-  margin: 0.55rem 0 0.8rem !important;
-  font-size: clamp(1.3rem, 1.8vw, 1.75rem);
-  line-height: 1.16;
+  max-width: none;
+  margin: 0.4rem 0 !important;
+  font-size: clamp(1.15rem, 1.5vw, 1.4rem);
+  line-height: 1.4;
 }
 
 .publication-authors {
-  color: var(--text-secondary);
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.publication-citation-venue {
+  margin: 0.4rem 0;
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.publication-resource {
+  margin: 0.65rem 0 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .publication-authors span {
@@ -3107,6 +3136,26 @@ article.publications-page {
    links, labels and emphasis cannot introduce a third font family. */
 body {
   font-family: var(--font-body);
+}
+
+.editorial-index,
+.project-meta,
+.project-period,
+.practice-preview-type {
+  font-size: 0.875rem !important;
+  letter-spacing: 0.05em;
+}
+
+.case-study-figure figcaption,
+.case-study-tags .project-tag,
+.projects-page .project-insight span,
+.site-title-role,
+.footer-contact a {
+  font-size: 0.875rem;
+}
+
+.case-study-tagline {
+  font-style: normal;
 }
 
 body * {

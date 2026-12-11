@@ -3,7 +3,7 @@
 
 <article class="case-study case-study-expanded">
   <header class="case-study-header">
-    <p class="case-study-theme">{{ p.theme }}</p>
+    <p class="case-study-theme">{{ p.research_type | default: p.theme }}</p>
     <h1 class="case-study-title">{{ p.name }}</h1>
     {% if p.role or p.period %}
     <p class="case-study-meta">

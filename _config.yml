@@ -24,10 +24,10 @@ minima:
 
 # 可选：让首页更友好
 header_pages:
-  - about.md
-  - projects.md
-  - publications.md
   - creative.md
+  - publications.md
+  - projects.md
+  - about.md
 
 # Keep build output and deployment metadata out of the generated website.
 exclude:
@@ -36,3 +36,5 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - _posts
+  - VISUAL-REDESIGN.md

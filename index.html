@@ -38,7 +38,7 @@ body_class: home-page
   <section class="research-connections" id="research-connections" aria-labelledby="research-connections-title">
     <header class="research-connections-heading">
       <p class="editorial-index">01 / RESEARCH CONNECTIONS</p>
-      <h2 id="research-connections-title">Three perspectives on creative agency.</h2>
+      <h2 id="research-connections-title">How my work connects to the Media Lab.</h2>
     </header>
 
     <div class="research-connections-grid">
@@ -104,7 +104,7 @@ body_class: home-page
   <section class="home-bridge" aria-labelledby="bridge-title">
     <p class="editorial-index">03 / RESEARCH ↔ PRACTICE</p>
     <div class="home-bridge-grid">
-      <h2 id="bridge-title">Creative practice is where the research questions begin.</h2>
+      <h2 id="bridge-title">Creative practice informs my research.</h2>
       <div>
         <p>{{ site.data.creative.framing }}</p>
         <a class="text-arrow" href="{{ '/creative/' | relative_url }}">Enter the practice archive <span>→</span></a>
@@ -123,7 +123,7 @@ body_class: home-page
       <p class="editorial-index">04 / CURRENT PRACTICE</p>
       <p class="practice-preview-type">Short film · {{ film.period }}</p>
       <h2 id="practice-preview-title">{{ film.title }}</h2>
-      <p>{{ film.synopsis }}</p>
+      <p>{{ film.preview | default: film.synopsis }}</p>
       <a class="button-link button-link-light" href="{{ film.url | relative_url }}">View stills &amp; script <span>→</span></a>
     </div>
   </section>
@@ -131,7 +131,7 @@ body_class: home-page
 
   <section class="home-contact-note" aria-labelledby="contact-title">
     <p class="editorial-index">05 / NEXT</p>
-    <h2 id="contact-title">Looking for interdisciplinary HCI communities where design, research, and creative practice inform one another.</h2>
+    <h2 id="contact-title">Looking for a research community that connects HCI and creative practice.</h2>
     <a href="mailto:lw403@duke.edu">Start a conversation →</a>
   </section>
 </div>

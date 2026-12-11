@@ -18,8 +18,8 @@ body_class: practice-page
     {% for work in interactive_works %}
     <article class="creative-item interactive-entry"{% if work.rotation %} data-paper-tilt style="--paper-tilt: {{ work.rotation }}deg"{% endif %}>
       <a class="interactive-card-link" href="{{ work.url | relative_url }}">
-        <p class="project-meta">{{ work.period }} · {{ work.role }}</p>
         <h3>{{ work.name }}</h3>
+        <p class="practice-work-date">{{ work.period }}</p>
         <figure class="interactive-collage-image">
           <img src="{{ work.image | relative_url }}" alt="Lumen, a luminous artificial lifeform" loading="eager">
         </figure>
@@ -42,21 +42,7 @@ body_class: practice-page
     <article class="creative-item film-entry film-teaser"{% if film.rotation %} data-paper-tilt style="--paper-tilt: {{ film.rotation }}deg"{% endif %}>
       <a class="film-card-link" href="{{ film.url | relative_url }}">
         <h3>{{ film.title }}</h3>
-        {% if film.slate %}
-        <div class="film-slate">
-          <div class="film-slate-line">
-            <span>{{ film.title | upcase }}</span>
-            <span>{{ film.slate.roll }}</span>
-          </div>
-          <div class="film-slate-line">
-            <span>{{ film.slate.credits }}</span>
-            <span>{{ film.slate.dates }}</span>
-          </div>
-        </div>
-        {% else %}
-        <div class="zine-meta">{{ film.role }}</div>
-        <div class="zine-meta">{{ film.place }} · {{ film.period }}</div>
-        {% endif %}
+        <p class="practice-work-date">{{ film.period }}</p>
 
         {% if film.photos and film.photos.size > 0 %}
         <div class="film-photo-grid film-photo-grid-teaser" aria-label="Preview stills">
@@ -66,7 +52,7 @@ body_class: practice-page
         </div>
         {% endif %}
 
-        <p class="film-teaser-blurb">{{ film.synopsis }}</p>
+        <p class="film-teaser-blurb">{{ film.preview | default: film.synopsis }}</p>
         <p class="creative-link-wrap film-teaser-cta"><span>View stills &amp; script →</span></p>
       </a>
     </article>
@@ -84,8 +70,11 @@ body_class: practice-page
     {% for poem in poems %}
     <article class="creative-item"{% if poem.rotation %} data-paper-tilt style="--paper-tilt: {{ poem.rotation }}deg"{% endif %}>
       <h3>{{ poem.title }}</h3>
-      <p>{{ poem.description }}</p>
-      <div class="zine-meta">{{ poem.year }} • {{ poem.category }}</div>
+      <p class="practice-work-date">{{ poem.year }}</p>
+      {% if poem.previews %}
+        {% include practice-work-previews.html previews=poem.previews document=poem.file title=poem.title %}
+      {% endif %}
+      {% if poem.description %}<p>{{ poem.description }}</p>{% endif %}
       {% if poem.research_note %}
       <p class="creative-research-note">{{ poem.research_note }}</p>
       {% endif %}
@@ -122,8 +111,11 @@ body_class: practice-page
   {% for zine in zines %}
   <article class="creative-item"{% if zine.rotation %} data-paper-tilt style="--paper-tilt: {{ zine.rotation }}deg"{% endif %}>
     <h3>{{ zine.title }}</h3>
+    <p class="practice-work-date">{{ zine.year }}</p>
+    {% if zine.previews %}
+      {% include practice-work-previews.html previews=zine.previews document=zine.pdf title=zine.title %}
+    {% endif %}
     <p>{{ zine.description }}</p>
-    <div class="zine-meta">{{ zine.year }} • {{ zine.category }}</div>
     {% if zine.research_note %}
     <p class="creative-research-note">{{ zine.research_note }}</p>
     {% endif %}

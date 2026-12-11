@@ -12,23 +12,20 @@ motivation: >
 
 system:
   body: >
-    The study builds an auditable Python pipeline connecting 479 human and AI stories to 958 valid
-    evaluations from two experts. Complete texts are encoded with pinned MiniLM and MPNet Sentence
-    Transformers using tokenizer-aware, lossless chunking and normalized token-weighted pooling.
-    Within-prompt cosine distance is computed against outcome-blind leave-one-out reference stories;
-    clustered regression, paired group bootstrap, and held-out reference perturbations test the stability
-    of the findings across encoders, distance definitions, and human, pooled, and balanced reference pools.
+    I built a Python pipeline linking 479 human- and AI-written stories with 958 ratings from two experts.
+    I used MiniLM and MPNet sentence embeddings to measure how semantically different each story was
+    from other stories written for the same prompt. I then examined whether these distances related
+    to experts' judgments, and tested how the results changed across encoders and reference sets.
   image: /assets/research/semantic-boundaries/cross-encoder-agreement.png
   caption: "Cross-encoder agreement for semantic distinctiveness: a measurement robustness check on the same 479-story corpus."
 
 study_heading: "Analysis & Validation"
 study: >
-  Models adjust for prompt and log word count while uncertainty is clustered across 120 participant or
-  model groups. Deterministic audits verify item-level joins, text coverage, focal-story exclusion,
-  segmentation, score aggregation, and generated figures. The public release contains reproducible
-  aggregate tables and tests while excluding raw stories, per-story ratings, model weights, and other
-  materials whose redistribution rights are not established. Implementation, testing, and documentation
-  were developed with OpenAI Codex assistance.
+  Analyses account for prompt and story length, with uncertainty estimated across 120 participant or
+  model groups. I checked the text-to-rating matches and confirmed that the representations included
+  each story's complete text. The public repository provides aggregate results, reproducible code,
+  and tests, without redistributing the raw stories or individual ratings. I developed the
+  implementation, testing, and documentation with assistance from OpenAI Codex.
 
 insight: >
   Semantic distinctiveness shows a modest positive association with expert-rated originality across both

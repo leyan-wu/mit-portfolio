@@ -1,6 +1,6 @@
 <article class="case-study">
   <header class="case-study-header">
-    <p class="case-study-theme">{{ include.project.theme }}</p>
+    <p class="case-study-theme">{{ include.project.research_type | default: include.project.theme }}</p>
     <h1 class="case-study-title">{{ include.project.name }}</h1>
     {% if include.project.role or include.project.period %}
     <p class="case-study-meta">

@@ -1,7 +1,7 @@
 framing: >
-  My creative practice is one way I develop and investigate research questions. Working with interactive
-  artificial life, film, poetry, photography, and zine-making keeps me close to embodiment, fragmentation,
-  memory, and materiality—the same concerns that shape my HCI work on co-creativity and emotional reflection.
+  Across film, poetry, collage, and interactive work, I explore how images, words, materials, and movement
+  can express experiences that are difficult to put into words. These projects also inform the questions
+  I bring to HCI research.
 
 interactive:
   - slug: lumen
@@ -11,8 +11,8 @@ interactive:
     role: Independent Interactive Work
     period: Sep – Oct 2026
     brief: >
-      A hand-tracked, voice-enabled artificial organism that explores how an embodied AI presence can
-      invite curiosity, care, and moments of comfort in an increasingly digital world.
+      An interactive digital organism that responds to hand gestures and voice, exploring how movement
+      and repeated encounters shape a sense of presence.
     insight: >
       Embodiment gives an AI encounter a new grammar: distance creates anticipation, touch requires pacing,
       and a persistent body makes the history of a relationship perceptible without claiming consciousness.
@@ -37,20 +37,20 @@ films:
     place: "Durham, NC"
     period: "Sep – Dec 2025"
     slate:
-      roll: "ROLL 01"
       credits: "WRITER/DIR · DURHAM, NC"
       dates: "SEP–DEC 2025"
     status: "Currently in post-production. The stills above are from set; I'll add the film itself once it's cut."
+    preview: >
+      Over a lingering summer, two young women navigate emotional numbness and existential uncertainty.
+      A dream of a silently burning house gives form to their longing for catharsis and change.
     synopsis: >
-      Two young women, one summer that won't quite end. Another Ending of June follows them through
-      emotional numbness and quiet existential drift—naturalistic vignettes building toward a dream
-      sequence centered on a house, silently burning. Not destruction so much as a wish: to finally
-      witness catharsis, to watch something transform instead of just persisting.
+      Another Ending of June follows two young women through emotional numbness and uncertainty over
+      a lingering summer. Everyday scenes lead into a dream of a silently burning house, expressing
+      their wish for catharsis and change.
     process: >
-      I wrote and directed the film, operated a RED Digital Cinema camera through principal photography,
-      and built its visual language around a handful of recurring motifs—a ticking clock, the ocean,
-      an old tree, candlelight against dark—each one doing quiet work to externalize what the characters
-      can't quite say out loud.
+      I wrote and directed the film and operated a RED Digital Cinema camera during principal photography.
+      Recurring images and sounds, including a ticking clock, the ocean, an old tree, and candlelight,
+      express feelings the characters struggle to put into words.
     url: /practice/another-ending-of-june/
     photos:
       - /assets/practice/june/01.jpg
@@ -62,12 +62,19 @@ films:
 
 zines:
   - title: "Fragment of Life"
+    previews:
+      - src: /assets/practice/fragments/preview-03.jpg
+        alt: "Episode 0 spread with flowing black-and-white textures from Fragment of Life"
+        page: 3
+      - src: /assets/practice/fragments/preview-13.jpg
+        alt: "Collaged eyes and layered typography in the Episode Infinity spread from Fragment of Life"
+        page: 13
     rotation: -1.8
-    description: "A visual journey through moments and memories"
+    description: "A zine combining poetry, collage, and a two-sided reading structure."
     pdf: "/Fragments Of Life.pdf"
     category: "poetry"
     year: "2024"
-    research_note: "Explores how fragments of everyday images accumulate into personal narrative—informing my interest in collage as reflective practice."
+    research_note: "Read from opposite ends, the two sequences meet in the middle, placing emptiness alongside an imagined paradise."
     explanation_label: "Read project explanation"
     explanation_paragraphs:
       - >
@@ -79,12 +86,18 @@ zines:
 
 poems:
   - title: "Leaving"
+    previews:
+      - src: /assets/practice/leaving/preview-01.jpg
+        alt: "Poetry paired with a two-part photographic collage in Leaving"
+        page: 1
+      - src: /assets/practice/leaving/preview-05.jpg
+        alt: "The closing Leaving poem layered over a blurred photographic scene"
+        page: 5
     rotation: 1.6
-    description: "A poetry work in dialogue with photographic images."
     file: "/Leaving.pdf"
     category: "poetry + photography"
     year: "2026"
-    research_note: "Pairs text and image to study how meaning emerges in dialogue across modalities—a thread that runs through my multimodal systems work."
+    research_note: "Five poems combine photography and digital collage to explore the pain and disorientation of growing up."
     explanation_label: "Read artist's statement"
     explanation_paragraphs:
       - >

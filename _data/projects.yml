@@ -1,6 +1,6 @@
 - slug: juxta
   name: "Disrupted Harmony: How Visual–Audio Incongruence Influences Creativity in Collage Making"
-  theme: "Co-Creative Systems"
+  research_type: "Interactive system & empirical study"
   flagship: true
   role: HII Lab | Duke Kunshan University
   period: Jan – July 2026
@@ -25,18 +25,18 @@
     - Pre-study (N=5) calibrating sound–image semantic distance via SBERT and participant ratings
     - Within-subjects main study (N=16) with CSI, NASA-TLX, Surprisingness Scale, and interviews
   tags: [Multimodal AI, Co-Creativity, Productive Friction, Bisociation, YOLOv8, SBERT]
-  paper: First-author paper, accepted by ICMI 2026
+  paper: First-author paper, ICMI 2026
   image: /assets/research/juxta/figure-1.png
 
 - slug: chi-digital-collage
   name: "Exploring the Impacts of AI Technologies on Digital Collage Creation"
-  theme: "Co-Creative Systems"
+  research_type: "Co-design study"
   flagship: false
   role: CHI EA 2025
   period: Jan – May 2025
   brief: >
-    A co-design study on how AI techniques reshape digital collage-making—creative ownership, emotional
-    engagement, and when AI support stays welcome vs. oversteps.
+    A co-design study of how AI support shapes creative ownership and emotional engagement in digital
+    collage, and when it interferes with makers’ intentions.
   motivation: >
     How does AI reshape collage-making beyond speed—changing users' sense of creative ownership and
     emotional engagement across selecting, editing, composing, and finalizing?
@@ -59,7 +59,7 @@
 
 - slug: coller
   name: "Coller: An AI-Assisted Traditional Collage-Making System for Therapeutic-Oriented Support"
-  theme: "AI & Well-being"
+  research_type: "Interactive system & exploratory study"
   flagship: false
   role: Student Research Scholar (SRS) Program | Research Assistant | HII Lab | Duke Kunshan University
   period: May - Dec 2025
@@ -87,7 +87,7 @@
 
 - slug: semantic-boundaries
   name: "The Semantic Boundaries of Creativity"
-  theme: "Computational Creativity"
+  research_type: "Computational analysis"
   flagship: false
   role: Independent Research Project
   period: Oct 2026

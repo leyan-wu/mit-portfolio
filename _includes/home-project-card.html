@@ -5,7 +5,7 @@
     <span class="project-number">0{{ include.position }}</span>
   </a>
   <div class="home-project-copy">
-    <p class="project-meta">{{ p.theme }} · {{ p.period }}</p>
+    <p class="project-meta">{{ p.research_type | default: p.theme }} · {{ p.period }}</p>
     <h3><a href="{{ '/research/' | append: p.slug | append: '/' | relative_url }}">{{ p.name }}</a></h3>
     <p>{{ p.brief }}</p>
     <a class="text-arrow" href="{{ '/research/' | append: p.slug | append: '/' | relative_url }}">Read case study <span>→</span></a>

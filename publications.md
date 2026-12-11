@@ -12,13 +12,12 @@ body_class: publications-page
   <div class="publications-list">
     {% for pub in pubs %}
     <article class="publication-item">
-      <span class="publication-number">0{{ forloop.index }}</span>
       <div class="publication-copy">
-        <p class="publication-venue">{{ pub.venue }} · {{ pub.status }}</p>
-        <h2 class="publication-title">{{ pub.title }}</h2>
-        <p class="publication-authors">{{ pub.authors | escape | replace: 'Wu, L.', '<strong>Wu, L.</strong>' }}</p>
+        <h2 class="publication-title">{{ pub.title }}.</h2>
+        <p class="publication-authors">{{ pub.authors | escape | replace: 'Wu, L.', '<strong>Wu, L.</strong>' }} ({{ pub.year }}).</p>
+        <p class="publication-citation-venue">{{ pub.venue | escape }}.</p>
         {% if pub.link and pub.link != "" %}
-        <p><a class="text-arrow" href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">View paper <span>↗</span></a></p>
+        <p class="publication-resource"><a href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">{% if pub.doi %}DOI: {{ pub.doi }}{% else %}Paper (PDF){% endif %}</a></p>
         {% endif %}
       </div>
     </article>
